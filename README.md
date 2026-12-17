@@ -12,7 +12,7 @@
 ![CPI](https://img.shields.io/badge/CPI-1.467-0076A8?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-Completed-brightgreen?style=for-the-badge)
 
-<img src="sim/waveform%20images/tb_pipeline%20regs%20expand.png" width="900" alt="Top level simulation with the register file expanded">
+<img src="sim/16-Bit%20Pipelined%20Processor%20Banner.png" width="900" alt="16-Bit Pipelined Processor Banner">
 
 **Open Ended Lab, CEL-221, Fall 2026**
 Department of Computer Engineering, Bahria University Islamabad
