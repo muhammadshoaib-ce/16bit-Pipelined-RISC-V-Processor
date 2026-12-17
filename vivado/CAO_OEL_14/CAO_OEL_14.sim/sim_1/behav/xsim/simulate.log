@@ -1,0 +1,82 @@
+Vivado Simulator 2018.2
+Time resolution is 1 ps
+cycle 1  t=20000  PC=1  IF=540a  ID=520c  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 2  t=30000  PC=2  IF=1650  ID=540a  stall=0  flush=0  fwdA=00  fwdB=00  alu=12
+cycle 3  t=40000  PC=3  IF=2850  ID=1650  stall=0  flush=0  fwdA=00  fwdB=00  alu=10
+cycle 4  t=50000  PC=4  IF=3a50  ID=2850  stall=0  flush=0  fwdA=01  fwdB=10  alu=22
+cycle 5  t=60000  PC=5  IF=4c50  ID=3a50  stall=0  flush=0  fwdA=00  fwdB=01  alu=2
+cycle 6  t=70000  PC=6  IF=1ee0  ID=4c50  stall=0  flush=0  fwdA=00  fwdB=00  alu=8
+cycle 7  t=80000  PC=7  IF=2fd0  ID=1ee0  stall=0  flush=0  fwdA=00  fwdB=00  alu=14
+cycle 8  t=90000  PC=8  IF=7e00  ID=2fd0  stall=0  flush=0  fwdA=00  fwdB=00  alu=24
+cycle 9  t=100000  PC=9  IF=6200  ID=7e00  stall=0  flush=0  fwdA=10  fwdB=00  alu=14
+cycle 10  t=110000  PC=10  IF=1448  ID=6200  stall=0  flush=0  fwdA=00  fwdB=10  alu=0
+cycle 11  t=120000  PC=11  IF=8442  ID=1448  stall=1  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 12  t=130000  PC=11  IF=8442  ID=1448  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 13  t=140000  PC=12  IF=5c07  ID=8442  stall=0  flush=0  fwdA=01  fwdB=01  alu=28
+cycle 14  t=150000  PC=13  IF=8242  ID=5c07  stall=0  flush=0  fwdA=00  fwdB=10  alu=65522
+cycle 15  t=160000  PC=14  IF=561f  ID=8242  stall=0  flush=0  fwdA=00  fwdB=00  alu=7
+cycle 16  t=170000  PC=15  IF=581f  ID=561f  stall=0  flush=1  fwdA=00  fwdB=00  alu=0
+cycle 17  t=180000  PC=16  IF=5a01  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 18  t=190000  PC=17  IF=0000  ID=5a01  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 19  t=200000  PC=18  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=1
+cycle 20  t=210000  PC=19  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 21  t=220000  PC=20  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 22  t=230000  PC=21  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 23  t=240000  PC=22  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 24  t=250000  PC=23  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 25  t=260000  PC=24  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 26  t=270000  PC=25  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 27  t=280000  PC=26  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 28  t=290000  PC=27  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+
+=============== FINAL ARCHITECTURAL STATE ===============
+  PASS  R1 = 14
+  PASS  R2 = 28
+  PASS  R3 = 22
+  PASS  R4 = 2
+  PASS  R5 = 1
+  PASS  R6 = 7
+  PASS  R7 = 14
+  PASS  dmem[0] = 14
+=============== ALL CHECKS PASSED ===============
+
+cycle 1  t=20000  PC=1  IF=540a  ID=520c  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 2  t=30000  PC=2  IF=1650  ID=540a  stall=0  flush=0  fwdA=00  fwdB=00  alu=12
+cycle 3  t=40000  PC=3  IF=2850  ID=1650  stall=0  flush=0  fwdA=00  fwdB=00  alu=10
+cycle 4  t=50000  PC=4  IF=3a50  ID=2850  stall=0  flush=0  fwdA=01  fwdB=10  alu=22
+cycle 5  t=60000  PC=5  IF=4c50  ID=3a50  stall=0  flush=0  fwdA=00  fwdB=01  alu=2
+cycle 6  t=70000  PC=6  IF=1ee0  ID=4c50  stall=0  flush=0  fwdA=00  fwdB=00  alu=8
+cycle 7  t=80000  PC=7  IF=2fd0  ID=1ee0  stall=0  flush=0  fwdA=00  fwdB=00  alu=14
+cycle 8  t=90000  PC=8  IF=7e00  ID=2fd0  stall=0  flush=0  fwdA=00  fwdB=00  alu=24
+cycle 9  t=100000  PC=9  IF=6200  ID=7e00  stall=0  flush=0  fwdA=10  fwdB=00  alu=14
+cycle 10  t=110000  PC=10  IF=1448  ID=6200  stall=0  flush=0  fwdA=00  fwdB=10  alu=0
+cycle 11  t=120000  PC=11  IF=8442  ID=1448  stall=1  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 12  t=130000  PC=11  IF=8442  ID=1448  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 13  t=140000  PC=12  IF=5c07  ID=8442  stall=0  flush=0  fwdA=01  fwdB=01  alu=28
+cycle 14  t=150000  PC=13  IF=8242  ID=5c07  stall=0  flush=0  fwdA=00  fwdB=10  alu=65522
+cycle 15  t=160000  PC=14  IF=561f  ID=8242  stall=0  flush=0  fwdA=00  fwdB=00  alu=7
+cycle 16  t=170000  PC=15  IF=581f  ID=561f  stall=0  flush=1  fwdA=00  fwdB=00  alu=0
+cycle 17  t=180000  PC=16  IF=5a01  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 18  t=190000  PC=17  IF=0000  ID=5a01  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 19  t=200000  PC=18  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=1
+cycle 20  t=210000  PC=19  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 21  t=220000  PC=20  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 22  t=230000  PC=21  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 23  t=240000  PC=22  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 24  t=250000  PC=23  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 25  t=260000  PC=24  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 26  t=270000  PC=25  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 27  t=280000  PC=26  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+cycle 28  t=290000  PC=27  IF=0000  ID=0000  stall=0  flush=0  fwdA=00  fwdB=00  alu=0
+
+=============== FINAL ARCHITECTURAL STATE ===============
+  PASS  R1 = 14
+  PASS  R2 = 28
+  PASS  R3 = 22
+  PASS  R4 = 2
+  PASS  R5 = 1
+  PASS  R6 = 7
+  PASS  R7 = 14
+  PASS  dmem[0] = 14
+=============== ALL CHECKS PASSED ===============
+
